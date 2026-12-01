@@ -17,7 +17,7 @@
 ![introduction](figs/framework.png)
 
 ## 📰News
-- **[2026.11.13]** HER-Seg was accepted by Medical Image Analysis (MedIA).
+- **[2026.11.13]** HER-Seg was accepted by **Medical Image Analysis (MedIA)**.
 - **[2025.04.08]** The pre-print paper is now available! Fine-tuning the model with 1024×1024 image resolution and 16 batch sizes only needs **9.4GB** GPU memory (~1 GTX1080ti or 1 RTX3060), 4 batch sizes only needs **2.6GB** GPU memory (~1 GTX1060 3G). We hope everyone can enjoy our model.
 - **[2025.04.08]** The checkpoint pre-trained on 0.1% SA-1B dataset is now available!  
 
@@ -67,13 +67,12 @@ We provide all pre-trained models here.
 ## 📜Citation
 If you find this work helpful for your project, please consider citing the following paper:
 ```
-@misc{xu2025hrmedsegunlockinghighresolutionmedical,
-      title={HRMedSeg: Unlocking High-resolution Medical Image segmentation via Memory-efficient Attention Modeling}, 
-      author={Qing Xu and Zhenye Lou and Chenxin Li and Xiangjian He and Rong Qu and Tesema Fiseha Berhanu and Yi Wang and Wenting Duan and Zhen Chen},
-      year={2025},
-      eprint={2504.06205},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2504.06205}, 
+@article{xu2026her,
+  title={HER-Seg: Holistically efficient segmentation for high-resolution medical images},
+  author={Xu, Qing and Lou, Zhenye and Li, Chenxin and Li, Yue and He, Xiangjian and Tesema, Fiseha B and Qu, Rong and Duan, Wenting and Chen, Zhen},
+  journal={Medical Image Analysis},
+  pages={104409},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
